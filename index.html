@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- ✏️ EDIT: your name, role and a one-line summary. Keep the title under ~60 characters. -->
+    <title>Your Name — Video Editor &amp; Designer</title>
+    <meta name="description" content="Your Name, video editor and designer from Your City. X+ years editing documentaries, YouTube videos, Shorts and thumbnails. Showreel, work and resume.">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-video-preview:-1">
+    <meta name="theme-color" content="#0a0a0a">
+    <meta name="format-detection" content="telephone=no">
+
+    <!-- Social share preview (WhatsApp, LinkedIn, Facebook, X).
+         After you publish, change og:image and twitter:image to the FULL address, e.g. https://your-site.netlify.app/assets/img/og-image.jpg -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Your Name — Portfolio">
+    <meta property="og:title" content="Your Name — Video Editor &amp; Designer">
+    <meta property="og:description" content="Video editor &amp; designer · X+ years · documentaries, YouTube videos, Shorts and thumbnails. See the showreel, work and resume.">
+    <meta property="og:image" content="assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Your Name, video editor and designer">
+    <meta property="og:locale" content="en_US">
+    <meta property="profile:first_name" content="Your">
+    <meta property="profile:last_name" content="Name">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Your Name — Video Editor &amp; Designer">
+    <meta name="twitter:description" content="Video editor &amp; designer · X+ years · documentaries, YouTube videos, Shorts and thumbnails.">
+    <meta name="twitter:image" content="assets/img/og-image.jpg">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <!-- Structured data for search engines. ✏️ EDIT the values; delete lines you don't need. -->
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "ProfilePage",
+   "@id": "#profile",
+   "name": "Your Name — Video Editor & Designer",
+   "inLanguage": "en",
+   "mainEntity": { "@id": "#person" }
+  },
+  {
+   "@type": "Person",
+   "@id": "#person",
+   "name": "Your Name",
+   "jobTitle": "Video Editor & Designer",
+   "description": "Your Name is a video editor and designer with X+ years editing documentaries, YouTube videos, Shorts and thumbnails.",
+   "image": "assets/img/profile-cutout.webp",
+   "email": "mailto:you@example.com",
+   "knowsAbout": ["Video editing", "Documentary editing", "YouTube video editing", "Shorts editing", "Titles and animation", "Colour correction", "Audio editing", "Thumbnail design", "Adobe Premiere Pro", "Adobe After Effects", "Adobe Photoshop", "Adobe Illustrator"],
+   "hasOccupation": { "@type": "Occupation", "name": "Video Editor" }
+  }
+ ]
+}
+    </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Cpath d='M24 18l24 14-24 14z' fill='%23ff5a1f'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wdth,wght@62..125,400..900&family=Bangers&family=Catamaran:wght@600;800;900&family=JetBrains+Mono:wght@400;700&family=Mrs+Saint+Delafield&family=Oswald:wght@400;500;600;700&family=Permanent+Marker&family=Rye&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-loading">
+
+<!-- ============ PRELOADER ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__slate">
+    <svg class="slate" viewBox="0 0 240 200" aria-hidden="true">
+      <g class="slate__arm">
+        <rect x="10" y="20" width="220" height="34" rx="3" fill="#111" stroke="#f3f0ea" stroke-width="3"/>
+        <path d="M30 20l-18 34M70 20l-18 34M110 20l-18 34M150 20l-18 34M190 20l-18 34M230 20l-18 34" stroke="#f3f0ea" stroke-width="12"/>
+      </g>
+      <rect x="10" y="58" width="220" height="34" rx="3" fill="#111" stroke="#f3f0ea" stroke-width="3"/>
+      <path d="M30 58l-18 34M70 58l-18 34M110 58l-18 34M150 58l-18 34M190 58l-18 34M230 58l-18 34" stroke="#ff5a1f" stroke-width="12"/>
+      <rect x="10" y="96" width="220" height="96" rx="4" fill="#111" stroke="#f3f0ea" stroke-width="3"/>
+      <path d="M10 128h220M10 160h220M120 96v96" stroke="#f3f0ea" stroke-opacity=".35" stroke-width="2"/>
+      <text x="20" y="120" class="slate__t">PROD</text><text x="130" y="120" class="slate__t">ROLL</text>
+      <text x="20" y="152" class="slate__t">SCENE 01</text><text x="130" y="152" class="slate__t">TAKE 01</text>
+      <text x="20" y="183" class="slate__t slate__t--o">YOUR NAME</text><text x="130" y="183" class="slate__t">2026</text>
+    </svg>
+  </div>
+  <div class="loader__tc"><span class="rec-dot"></span><span id="loaderTc">00:00:00:00</span></div>
+  <div class="loader__bar"><i id="loaderBar"></i></div>
+  <p class="loader__msg">Importing footage…</p>
+  <div class="loader__shutter loader__shutter--t"></div>
+  <div class="loader__shutter loader__shutter--b"></div>
+</div>
+
+<!-- ============ GLOBAL CHROME ============ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"><span class="cursor__label">PLAY</span></div><div class="cursor__dot"></div></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Back to top">YN<span>.</span></a>
+  <div class="nav__tc" aria-hidden="true"><span class="rec-dot"></span><span>REC</span><b id="navTc">00:00:00:00</b></div>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#edit">The Edit</a>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#services">Services</a>
+    <a href="#work">Work</a>
+    <a href="#reels">Reels</a>
+  </nav>
+  <a href="assets/resume.pdf" class="btn btn--sm btn--line nav__cv" target="_blank" rel="noopener" download>Resume <span aria-hidden="true">↓</span></a>
+  <a href="#contact" class="btn btn--sm btn--orange">Hire me</a>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+<div class="mnav" id="mnav">
+  <a href="#edit">The Edit</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#work">Work</a><a href="#reels">Reels</a><a href="#contact">Contact</a>
+  <a class="mnav__cv" href="assets/resume.pdf" target="_blank" rel="noopener" download>Download resume ↓</a>
+</div>
+
+<!-- timeline progress -->
+<div class="scrubber" aria-hidden="true"><div class="scrubber__fill" id="scrubFill"></div><div class="scrubber__head" id="scrubHead"></div></div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero__corner hero__corner--l">
+    <p>VIDEO EDITOR<br>DESIGNER</p><i></i>
+  </div>
+  <div class="hero__corner hero__corner--r"><p>CREATE <b>•</b> EDIT <b>•</b> INSPIRE</p></div>
+
+  <div class="hero__rail hero__rail--l" aria-hidden="true"><i class="tri"></i><i></i><i></i><i class="tri"></i><i class="o"></i><i class="o"></i></div>
+  <div class="hero__rail hero__rail--r" aria-hidden="true"><i class="tri r"></i><i></i><i></i><i class="tri r o"></i></div>
+
+  <div class="hero__stage" id="heroStage">
+    <div class="hero__ghost" aria-hidden="true">SHOWREEL</div>
+    <div class="knock" data-cursor="play" id="heroKnock" role="button" tabindex="0" aria-label="Play showreel">
+      <video class="knock__video" id="heroVideo" src="assets/reel/showreel.mp4" poster="assets/reel/poster.webp" autoplay muted loop playsinline preload="auto"></video>
+      <div class="knock__mask"><p class="knock__word" data-split aria-hidden="true">SHOWREEL</p></div>
+    </div>
+    <svg class="spark spark--hero" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0C53 35 65 47 100 50 65 53 53 65 50 100 47 65 35 53 0 50 35 47 47 35 50 0z"/></svg>
+    <svg class="sig" viewBox="0 0 520 140" aria-hidden="true">
+      <text x="10" y="95" class="sig__text">Yourname</text>
+      <path class="sig__swash" d="M20 118 C 140 96, 300 100, 510 60"/>
+    </svg>
+  </div>
+
+  <div class="hero__name">
+    <h1 class="hero__fullname" data-reveal="up">YOUR&nbsp;&nbsp;NAME<span class="sr-only"> — Video Editor &amp; Designer</span></h1>
+    <p class="hero__tag" data-reveal="up" style="--d:.1s">STORYTELLING THROUGH EDITS</p>
+  </div>
+
+  <div class="strip" aria-hidden="true">
+    <div class="strip__track" id="stripTrack"></div>
+  </div>
+
+  <div class="hero__bar">
+    <button class="playbtn" id="playReel" data-cursor="play"><span class="playbtn__lines"><i></i><i></i><i></i></span>PLAY <b>▶</b></button>
+    <div class="apps">
+      <span class="app app--pr">Pr</span><i class="spark-mini">✦</i>
+      <span class="app app--ae">Ae</span><i class="spark-mini">✦</i>
+      <span class="app app--ps">Ps</span><i class="spark-mini">✦</i>
+      <span class="app app--ai">Ai</span>
+    </div>
+    <div class="hero__year"><span class="ticks" aria-hidden="true"></span>2026</div>
+  </div>
+  <div class="hero__progress" aria-hidden="true"><i id="heroProg"></i></div>
+
+  <!-- stickers -->
+  <div class="sticker sticker--rec" data-drag style="--x:6%;--y:24%;--r:-8deg" aria-hidden="true"><span class="rec-dot"></span>REC</div>
+  <div class="sticker sticker--4k" data-drag style="--x:88%;--y:66%;--r:12deg" aria-hidden="true">4K</div>
+  <p class="hint" aria-hidden="true">psst… the stickers are draggable ✌</p>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="band band--light" aria-hidden="true">
+  <div class="band__track" data-marquee="1">
+    <span>SOCIAL MEDIA &amp; REELS</span><b>♣♦</b><span>DOCUMENTARY</span><b>♣♦</b><span>ANIMATION</span><b>♣♦</b><span>YOUTUBE</span><b>♣♦</b><span>VOICE-OVER</span><b>♣♦</b>
+  </div>
+</div>
+
+<!-- ============ THE EDIT (scroll scrub) ============ -->
+<section class="edit" id="edit">
+  <div class="edit__pin">
+    <div class="edit__head">
+      <p class="eyebrow"><span class="rec-dot"></span> Scroll to scrub</p>
+      <h2 class="title-xl">THE <em>EDIT</em></h2>
+    </div>
+
+    <div class="nle">
+      <div class="nle__top">
+        <span class="nle__dots"><i></i><i></i><i></i></span>
+        <span class="nle__file">Program: <b>Showreel_v12_FINAL_final.mp4</b></span>
+        <span class="nle__ws">Editing · Color · Effects · Audio</span>
+      </div>
+      <div class="nle__body">
+        <div class="nle__monitor">
+          <video id="scrubVideo" src="assets/reel/scrub.mp4" muted playsinline preload="auto"></video>
+          <div class="nle__lut" id="lutTag">LOG</div>
+          <div class="nle__safe" aria-hidden="true"></div>
+          <div class="nle__lower" id="lowerThird"><b>YOUR NAME</b><span>Video Editor · Designer</span></div>
+          <div class="nle__render" id="renderBox"><p>Exporting H.264 · 1080p</p><div class="nle__rbar"><i id="renderBar"></i></div><p class="nle__rpct" id="renderPct">0%</p></div>
+          <div class="nle__mtc"><span id="monTc">00:00:00:00</span><span>Fit ▾</span><span>Full ▾</span></div>
+        </div>
+        <aside class="nle__panel">
+          <ol class="steps" id="steps">
+            <li data-step="0"><b>01</b><div><h3>Import &amp; Selects</h3><p>Watch every second of raw footage, log the best moments.</p></div></li>
+            <li data-step="1"><b>02</b><div><h3>Story Cut</h3><p>Shot decisions built on each scene’s value to the story.</p></div></li>
+            <li data-step="2"><b>03</b><div><h3>Titles &amp; Animation</h3><p>Titles, lower-thirds and animated logos in After Effects.</p></div></li>
+            <li data-step="3"><b>04</b><div><h3>Colour Grade</h3><p>Flat footage → a cinematic, consistent look.</p></div></li>
+            <li data-step="4"><b>05</b><div><h3>Sound &amp; Export</h3><p>VO, music, mix — delivered for every platform.</p></div></li>
+          </ol>
+        </aside>
+      </div>
+      <div class="tl" id="tl">
+        <div class="tl__ruler" id="tlRuler"></div>
+        <div class="tl__tracks">
+          <div class="tl__track" data-name="V2"><div class="tl__lane" id="laneV2"></div></div>
+          <div class="tl__track" data-name="V1"><div class="tl__lane" id="laneV1"></div></div>
+          <div class="tl__track tl__track--a" data-name="A1"><div class="tl__lane" id="laneA1"></div></div>
+          <div class="tl__track tl__track--a" data-name="A2"><div class="tl__lane" id="laneA2"></div></div>
+        </div>
+        <div class="tl__head" id="tlHead"><span id="tlTc">00:00</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT (paper) ============ -->
+<section class="paper about" id="about">
+  <div class="torn torn--top" aria-hidden="true"></div>
+  <div class="about__grid">
+    <div class="about__photo" data-reveal="box">
+      <div class="selbox">
+        <img src="assets/img/profile-cutout.webp" alt="Your Name, video editor and designer" width="900" height="1146" loading="lazy">
+        <i class="h h1"></i><i class="h h2"></i><i class="h h3"></i><i class="h h4"></i><i class="h h5"></i><i class="h h6"></i><i class="h h7"></i><i class="h h8"></i>
+        <span class="selbox__info">W 100% · H 100% · ⟳ 0°</span>
+      </div>
+      <p class="doodle doodle--me" aria-hidden="true">that’s me! <svg viewBox="0 0 120 60"><path d="M5 10 C 40 0, 80 10, 100 45 M88 40 l12 6 2-14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></p>
+    </div>
+
+    <div class="about__text">
+      <h2 class="hello" data-split data-reveal="stamp">HELLO</h2>
+      <p class="about__hi" data-reveal="up"><span class="ta">Hi there!</span> I’m Your Name.</p>
+      <div class="about__copy" data-reveal="up" style="--d:.1s">
+        <p>Great editing is more than smooth transitions. It’s about holding attention, keeping viewers engaged and delivering a message people remember.</p>
+        <p>Since 20XX I’ve been the video editor behind <strong>Channel One</strong> and <strong>Channel Two</strong>: documentaries, interviews, YouTube Shorts and thumbnails, with animated titles, colour and sound handled end-to-end.</p>
+        <p>Every project starts with one goal: turn the brief into visuals that perform, connect and leave a lasting impression.</p>
+      </div>
+      <h3 class="h-wide" data-reveal="up">EDUCATION</h3>
+      <p class="about__line" data-reveal="up">YOUR UNIVERSITY — YOUR COLLEGE<br>YOUR DEGREE · YEAR</p>
+    </div>
+
+    <div class="about__side">
+      <h3 class="h-wide" data-reveal="up">SKILLS</h3>
+      <div class="skills">
+        <span class="app app--lg app--pr" data-reveal="pop">Pr<small>Premiere Pro</small></span>
+        <span class="app app--lg app--ae" data-reveal="pop" style="--d:.08s">Ae<small>After Effects</small></span>
+        <span class="app app--lg app--ps" data-reveal="pop" style="--d:.16s">Ps<small>Photoshop</small></span>
+        <span class="app app--lg app--ai" data-reveal="pop" style="--d:.24s">Ai<small>Illustrator</small></span>
+      </div>
+      <ul class="chips" data-reveal="up">
+        <li>Story Editing</li><li>Animated Titles</li><li>Colour Correction</li><li>Audio Cleanup</li><li>Captions &amp; Subtitles</li><li>Multi-cam Edits</li><li>Thumbnail Design</li>
+      </ul>
+      <h3 class="h-wide" data-reveal="up">EXPERIENCE</h3>
+      <ol class="xp">
+        <li data-reveal="up"><b>2022 – 2026</b><span>EDITOR | DESIGNER</span><em>Company Name · City</em></li>
+        <li data-reveal="up"><b>2020 – 2021</b><span>FILM EDITOR</span><em>Company Name · City</em></li>
+        <li data-reveal="up"><b>2018 – 2019</b><span>DESIGNER</span><em>Company Name · City</em></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat" data-reveal="up"><b data-count="8">0</b><sup>+</sup><span>Years creative<br>experience</span></div>
+    <div class="stat" data-reveal="up" style="--d:.08s"><b data-count="24">0</b><span>Videos in this<br>portfolio</span></div>
+    <div class="stat" data-reveal="up" style="--d:.16s"><b data-count="3">0</b><sup>h+</sup><span>Of finished<br>runtime</span></div>
+    <div class="stat" data-reveal="up" style="--d:.24s"><b data-count="4">0</b><span>Formats: Doc · YT<br>Reels · Voice-over</span></div>
+  </div>
+
+  <div class="badge-spin" aria-hidden="true">
+    <svg viewBox="0 0 200 200"><defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+      <text><textPath href="#circ">VIDEO EDITOR • DESIGNER • STORYTELLER • </textPath></text></svg>
+    <span>▶</span>
+  </div>
+
+  <div class="sticker sticker--tape" data-drag style="--x:30%;--y:5%;--r:-6deg" aria-hidden="true">Welcome!</div>
+  <div class="sticker sticker--burst" data-drag style="--x:90%;--y:3%;--r:10deg" aria-hidden="true"><svg viewBox="0 0 100 100"><path d="M50 2l9 17 18-9-2 20 20 2-13 15 13 15-20 2 2 20-18-9-9 17-9-17-18 9 2-20-20-2 13-15L3 32l20-2-2-20 18 9z"/></svg><b>OPEN<br>TO WORK</b></div>
+  <div class="torn torn--bottom" aria-hidden="true"></div>
+</section>
+
+<!-- ============ EXPERIENCE: YOUTUBE CHANNELS ============ -->
+<section class="channels" id="experience">
+  <div class="channels__glow" aria-hidden="true"></div>
+  <div class="channels__head">
+    <p class="eyebrow eyebrow--o"><span class="rec-dot"></span> Experience · 2022 — 2026</p>
+    <h2 class="title-xl">5 YEARS <em>/</em> 2 CHANNELS</h2>
+    <p class="channels__sub">Editing videos, cutting Shorts and designing thumbnails for two YouTube channels, with new uploads going out every week.</p>
+  </div>
+
+  <div class="odo-row">
+    <div class="odo-block" data-reveal="up">
+      <div class="odo" id="odoViews" aria-label="Total views"></div>
+      <span>views on the top uploads below</span>
+    </div>
+    <div class="odo-mini" data-reveal="up" style="--d:.08s"><b id="topShortViews">—</b><span>most-viewed Short</span></div>
+    <div class="odo-mini" data-reveal="up" style="--d:.16s"><b id="uploadCount">—</b><span>uploads across both channels</span></div>
+  </div>
+
+  <div class="chgrid" id="chGrid"></div>
+  <p class="channels__note">Tap a channel to open its top 10 videos, top 10 Shorts and thumbnail wall. Ranked by views on YouTube.</p>
+  <div class="sticker sticker--sub" data-drag style="--x:84%;--y:4%;--r:8deg" aria-hidden="true"><i>▶</i>SUBSCRIBED</div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="paper services" id="services">
+  <div class="torn torn--top torn--dark" aria-hidden="true"></div>
+  <h2 class="services__title" aria-label="Services"><span>SERVICES</span></h2>
+  <div class="notes">
+    <article class="note" style="--r:-3deg;--d:0s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>SHORT-FORM<br>REELS</h3></div><div class="note__b"><p>Hooks in the first second, kinetic captions, sound design — built for Instagram &amp; YouTube Shorts.</p></div></div>
+    </article>
+    <article class="note" style="--r:2deg;--d:.08s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>DOCUMENTARY<br>EDITING</h3></div><div class="note__b"><p>Multi-chapter series and long-form films: structure, pacing and story that holds for 20+ minutes.</p></div></div>
+    </article>
+    <article class="note" style="--r:-1deg;--d:.16s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>TITLES &amp;<br>ANIMATION</h3></div><div class="note__b"><p>Animated titles, logo reveals, lower-thirds and effects in After Effects.</p></div></div>
+    </article>
+    <article class="note" style="--r:3deg;--d:.24s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>YOUTUBE &amp;<br>PODCASTS</h3></div><div class="note__b"><p>Multi-cam interviews, talking-heads and episodes — clean cuts, b-roll and branding.</p></div></div>
+    </article>
+    <article class="note" style="--r:-2deg;--d:.32s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>VOICE-OVER<br>STORIES</h3></div><div class="note__b"><p>Narrated reels: visuals matched beat-by-beat to the script, with music and end-cards.</p></div></div>
+    </article>
+    <article class="note" style="--r:1.5deg;--d:.4s" data-reveal="drop" tabindex="0">
+      <div class="note__in"><div class="note__f"><h3>COLOUR<br>&amp; SOUND</h3></div><div class="note__b"><p>Colour correction, grading, audio cleanup and music mixing for a polished final export.</p></div></div>
+    </article>
+  </div>
+  <div class="sticker sticker--cut" data-drag style="--x:86%;--y:84%;--r:-12deg" aria-hidden="true">CUT!</div>
+  <div class="sticker sticker--fx" data-drag style="--x:2%;--y:88%;--r:8deg" aria-hidden="true">FX</div>
+  <p class="services__tip" aria-hidden="true">hover a note to flip ↻</p>
+  <div class="torn torn--bottom torn--dark" aria-hidden="true"></div>
+</section>
+
+<!-- ============ LONG-FORM (horizontal film strip) ============ -->
+<section class="film" id="work">
+  <div class="film__pin">
+    <div class="film__head">
+      <p class="eyebrow eyebrow--o">Selected long-form · 16:9</p>
+      <h2 class="title-xl">DOCUMENTARY <em>&amp;</em> YOUTUBE</h2>
+    </div>
+    <div class="film__strip">
+      <div class="film__track" id="filmTrack"></div>
+    </div>
+    <div class="film__count"><b id="filmIdx">01</b> / <span id="filmTotal">08</span></div>
+  </div>
+</section>
+
+<!-- ============ REELS ============ -->
+<section class="reels" id="reels">
+  <div class="band band--dark" aria-hidden="true">
+    <div class="band__track" data-marquee="-1">
+      <span>SOCIAL MEDIA &amp; REELS</span><b>♣♦</b><span>9:16</span><b>♣♦</b><span>SHORTS</span><b>♣♦</b><span>TALKING HEAD</span><b>♣♦</b><span>AI STORIES</span><b>♣♦</b>
+    </div>
+  </div>
+  <div class="reels__head">
+    <h2 class="title-xl">REELS <em>&amp;</em> SHORTS</h2>
+    <div class="filters" role="tablist" aria-label="Filter reels">
+      <button class="filter is-on" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="filter" data-filter="talk" role="tab" aria-selected="false">Talking head</button>
+      <button class="filter" data-filter="series" role="tab" aria-selected="false">Series &amp; promos</button>
+      <button class="filter" data-filter="ai" role="tab" aria-selected="false">AI stories</button>
+      <button class="filter" data-filter="vo" role="tab" aria-selected="false">Voice-over</button>
+    </div>
+  </div>
+  <div class="reels__grid" id="reelGrid"></div>
+  <div class="reels__more">
+    <a class="btn btn--ghost" href="https://drive.google.com/" target="_blank" rel="noopener">Open the full video library ↗</a>
+  </div>
+  <div class="sticker sticker--viral" data-drag style="--x:88%;--y:7%;--r:9deg" aria-hidden="true">🔥 VIRAL</div>
+</section>
+
+<!-- ============ THUMBNAILS ============ -->
+<section class="paper thumbs" id="thumbs">
+  <div class="torn torn--top torn--dark" aria-hidden="true"></div>
+  <div class="thumbs__head">
+    <p class="eyebrow eyebrow--ink">Photoshop · Illustrator</p>
+    <h2 class="title-xl title-xl--ink">THUMBNAIL <em>DESIGN</em></h2>
+    <p class="thumbs__sub">Covers designed to stop the scroll — bold typography, bold colour, clear faces.</p>
+  </div>
+  <div class="fan" id="fan">
+    <figure class="fan__card" style="--i:-1"><img src="assets/posters/09.webp" alt="Sample cover 1" loading="lazy"><i class="tape"></i></figure>
+    <figure class="fan__card" style="--i:0"><img src="assets/posters/10.webp" alt="Sample cover 2" loading="lazy"><i class="tape"></i></figure>
+    <figure class="fan__card" style="--i:1"><img src="assets/posters/11.webp" alt="Sample cover 3" loading="lazy"><i class="tape"></i></figure>
+  </div>
+  <div class="torn torn--bottom torn--dark" aria-hidden="true"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="band band--orange" aria-hidden="true">
+    <div class="band__track" data-marquee="1">
+      <span>LET’S CREATE</span><b>✦</b><span>LET’S EDIT</span><b>✦</b><span>LET’S INSPIRE</span><b>✦</b>
+    </div>
+  </div>
+  <div class="contact__grid">
+    <div class="polaroid" data-reveal="up">
+      <img src="assets/img/profile-polaroid.webp" alt="Portrait of Your Name" loading="lazy">
+      <p>available for full-time roles ✓</p>
+      <i class="tape tape--tl"></i><i class="tape tape--tr"></i>
+    </div>
+    <div class="contact__body">
+      <p class="eyebrow eyebrow--o">Next scene</p>
+      <h2 class="contact__title" data-reveal="mask"><span class="ln"><span>HAVE A STORY?</span></span><span class="ln"><em>LET’S CUT IT.</em></span></h2>
+      <div class="contact__links">
+        <a class="clink" href="https://wa.me/15550000000" target="_blank" rel="noopener" data-reveal="up"><span>WhatsApp</span><b>+1 555 000 0000</b><i>↗</i></a>
+        <a class="clink" href="tel:+15550000000" data-reveal="up" style="--d:.06s"><span>Call</span><b>+1 555 000 0000</b><i>↗</i></a>
+        <a class="clink" href="mailto:you@example.com" data-reveal="up" style="--d:.12s"><span>Email</span><b>you@example.com</b><i>↗</i></a>
+        <a class="clink" href="https://drive.google.com/" target="_blank" rel="noopener" data-reveal="up" style="--d:.18s"><span>Full library</span><b>Google Drive — all videos</b><i>↗</i></a>
+      </div>
+      <div class="cv-row" data-reveal="up">
+        <a class="cvbtn" href="assets/resume.pdf" target="_blank" rel="noopener" download>
+          <span class="cvbtn__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="cvbtn__txt"><b>Download resume</b><small>Your_Name_Resume.pdf · PDF</small></span>
+        </a>
+        <a class="cvview" href="assets/resume.pdf" target="_blank" rel="noopener">View online ↗</a>
+      </div>
+      <p class="contact__loc">Based in Your City, Country · Your languages</p>
+    </div>
+  </div>
+
+  <footer class="wrap">
+    <div class="wrap__slate" id="wrapSlate" aria-hidden="true">
+      <svg viewBox="0 0 240 70"><g class="wrap__arm"><rect x="5" y="5" width="230" height="26" rx="3" fill="#f3f0ea"/><path d="M30 5l-14 26M70 5l-14 26M110 5l-14 26M150 5l-14 26M190 5l-14 26M230 5l-14 26" stroke="#0a0a0a" stroke-width="10"/></g><rect x="5" y="36" width="230" height="30" rx="3" fill="#f3f0ea"/><path d="M30 36l-14 30M70 36l-14 30M110 36l-14 30M150 36l-14 30M190 36l-14 30M230 36l-14 30" stroke="#ff5a1f" stroke-width="10"/></svg>
+    </div>
+    <p class="wrap__big">THAT’S A <em>WRAP</em></p>
+    <div class="wrap__row">
+      <span>© 2026 Your Name</span>
+      <button class="rewind" id="rewind">⟲ Rewind to start</button>
+      <span>Cut in Premiere · Built with HTML, CSS &amp; JS</span>
+    </div>
+  </footer>
+</section>
+</main>
+
+<!-- ============ CHANNEL DRAWER ============ -->
+<dialog class="chan" id="chan" aria-label="Channel work">
+  <header class="chan__head" id="chanHead"></header>
+  <div class="chan__tabs" role="tablist" id="chanTabs">
+    <button role="tab" data-tab="videos" class="is-on" aria-selected="true">Top videos <b>10</b></button>
+    <button role="tab" data-tab="shorts" aria-selected="false">Top Shorts <b>10</b></button>
+    <button role="tab" data-tab="wall" aria-selected="false">Thumbnail wall <b>20</b></button>
+  </div>
+  <div class="chan__body" id="chanBody"></div>
+  <button class="chan__close" id="chanClose" aria-label="Close channel">✕</button>
+</dialog>
+
+<!-- ============ PLAYER MODAL ============ -->
+<dialog class="player" id="player" aria-label="Video player">
+  <div class="player__frame" id="playerFrame"></div>
+  <div class="player__meta"><b id="playerTitle"></b><span id="playerSub"></span></div>
+  <button class="player__close" id="playerClose" aria-label="Close player">✕</button>
+</dialog>
+
+<script src="js/channels.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
